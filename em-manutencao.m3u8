@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:5
+#EXT-X-MEDIA-SEQUENCE:0
+#EXTINF:5.000000,
+em-manutencao0.ts
+#EXTINF:5.000000,
+em-manutencao1.ts
+#EXTINF:2.366667,
+em-manutencao2.ts
+#EXTINF:0.033333,
+em-manutencao3.ts
+#EXT-X-ENDLIST
